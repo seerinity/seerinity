@@ -1,16 +1,34 @@
-## Hi there 👋
+︵︵︵ ๑ ♡ ๑ ︵︵︵
 
-<!--
-**seerinity/seerinity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<img width="736" height="414" alt="Untitled397_20261203184849" src="https://github.com/user-attachments/assets/00dca523-4c36-4150-96eb-2388f4b7ac42" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align ="center"> <div align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FBD4E7&width=435&lines=%22we+both+like+apple+cider.%22;%22but+your+hair+is+smelling+like+fruit+punch.%22;%22and+i+dont+even+like+you+that+much.%22";%22 alt="Typing SVG" /></a
+
+ <img width="895" height="200" alt="0fca0c5c79d71d39112b4936992a0676" src="https://github.com/user-attachments/assets/335ef4b7-ceb0-49ea-bf6b-17dfe819536a" />
+
+‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ <p align ="center">‎‎ ‎ ![](https://komarev.com/ghpvc/?username=crowferal&color=F3C2E8&style=plastic&label=Cookies&abbreviated=true)
+ 
+
+<p align ="center"> Hi guys be my friend I don't bite
+<p align ="center"> larpies
+  
+   [uzi](https://github.com/Scr1bblez)
+<div align="center"> ⠀
+ 
+   [coal](https://github.com/grimsiobhan)
+<div align="center"> ⠀
+ 
+   [sapphicsolver](https://github.com/sapphicsolver)
+<div align="center"> ⠀
+ 
+   [lizzy](https://github.com/Meowowxatu)
+<div align="center"> ⠀
+ 
+<div align="center"> ⠀others don't have github
+
+<img width="736" height="414" alt="Untitled397_20261203185720" src="https://github.com/user-attachments/assets/6cddf209-8a7a-4a2d-9cfd-6539dec31a34" />
+
+
+<img width="250" height="228" alt="34c73914665f298d9cb5c1b0f45428bc" src="https://github.com/user-attachments/assets/b1ae4a04-7bdf-4f2a-bd21-c775a49b7b90" />
+
