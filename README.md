@@ -3,6 +3,7 @@
 
 <img width="736" height="414" alt="Untitled397_20261203184849" src="https://github.com/user-attachments/assets/00dca523-4c36-4150-96eb-2388f4b7ac42" />
 
+
 <p align ="center"> <div align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FBD4E7&width=435&lines=%22we+both+like+apple+cider.%22;%22but+your+hair+is+smelling+like+fruit+punch.%22;%22and+i+dont+even+like+you+that+much.%22";%22 alt="Typing SVG" /></a
 
  <img width="895" height="200" alt="0fca0c5c79d71d39112b4936992a0676" src="https://github.com/user-attachments/assets/335ef4b7-ceb0-49ea-bf6b-17dfe819536a" />
