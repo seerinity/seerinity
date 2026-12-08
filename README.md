@@ -25,8 +25,7 @@
    [lizzy](https://github.com/Meowowxatu)
 <div align="center"> ⠀
 
-   [chae]
-(https://github.com/dappearnor)
+   [chae](https://github.com/dappearnor)
 <div align="center"> ⠀
  
 <div align="center"> ⠀others don't have github
