@@ -21,7 +21,7 @@
    [coal](https://github.com/grimsiobhan)
 <div align="center"> ⠀
  
-   [sapphicsolver](https://github.com/sapphicsolver)
+   [doll dollar](https://github.com/sapphicsolver)
 <div align="center"> ⠀
  
    [lizzy](https://github.com/Meowowxatu)
